@@ -1,1 +1,35 @@
+Git and Github Documentation
+what is git.
+what is Github
+History og git
+Difference between centralized and distributive system
+Git --version
+Git config --global user. name "username"
+Git config --global user. email "email_address"
+
+Git init
+Git status
+Git add .\ Git add filename
+Git commit -m "message"
+Git log
+Git log --oneline
+
+Git branch
+Git branch branch_name
+Git switch branch_name
+Git merge branch_name
+Git branch -d branch_name
+
+Git stash
+Git stash pop
+Git stash list
+
+Git restore --filename
+Git tag -a version_number -m "message"
+git tag version_number
+Git rebase main
+Git clone repositary_address(link)
+Git push origin main
+Git pull origin main
+Git checkout commit id
 
