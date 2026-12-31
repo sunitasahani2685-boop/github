@@ -33,3 +33,7 @@ Git push origin main
 Git pull origin main
 Git checkout commit id
 
+ls -listing
+pwd -pathway
+touch bpc.txt- new file creat
+
